@@ -53,9 +53,9 @@
 | **Dg 7 Març**<br>*Lisboa Moderna* | Metro a Parque das Nações: Oceanário de Lisboa i telefèric. | Tarda lliure per a compres a l'Avinguda da Liberdade o pujar al Tramvia 28. | Últim sopar especial al barri de Santos o Estrela. |
 | **Dl 8 Març**<br>*Comiat* | Esmorzar tranquil i últimes compres de records (conserves, rajoles). | Trasllat en metro a l'aeroport amb 2,5 hores d'antelació. | Vol de tornada a casa. |
 
-# Enllaç calendari
+# Calendari
 
-https://calendar.google.com/calendar/u/0?cid=YXJ1bEBlbHB1aWcueGVpbGwubmV0
+![Calendari](src="https://calendar.google.com/calendar/embed?src=arul%40elpuig.xeill.net&ctz=Europe%2FMadrid") 
 
 # Enllaç full de càlcul
 
