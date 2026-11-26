@@ -60,3 +60,11 @@ https://calendar.google.com/calendar/u/0?cid=YXJ1bEBlbHB1aWcueGVpbGwubmV0
 # Enllaç full de càlcul
 
 https://docs.google.com/spreadsheets/d/1Nq9QvF-g1kgUHsRhP6bqtJOfugIIEdL-q0jbXyYX7UU/edit?usp=sharing
+
+# Enllaç ruta
+
+https://www.google.com/maps/d/edit?mid=1GOqG8Y1kAsrhHssoD5EMm0ZAOgbb5XM&usp=sharing
+
+# Explicació de la cel·la IF
+
+La meva cel·la IF el que fa es que agafa el pressupost total que són 1500€ i el resta amb els val·lors que hagin entre les cel·les B3 i B6 (què són cel·les a les que he posat el preu de les diferents coses) i si es major o igual a 0 posa dins del pressupost però si es menor posa t'has passat.
