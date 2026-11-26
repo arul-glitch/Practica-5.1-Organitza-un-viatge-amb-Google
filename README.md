@@ -68,3 +68,7 @@ https://www.google.com/maps/d/edit?mid=1GOqG8Y1kAsrhHssoD5EMm0ZAOgbb5XM&usp=shar
 # Explicació de la cel·la IF
 
 La meva cel·la IF el que fa es que agafa el pressupost total que són 1500€ i el resta amb els val·lors que hagin entre les cel·les B3 i B6 (què són cel·les a les que he posat el preu de les diferents coses) i si es major o igual a 0 posa dins del pressupost però si es menor posa t'has passat.
+
+# Quina diferència hi ha entre compartir el full amb qualsevol que tingui l'enllaç i amb persones concretes, i quina has triat i perquè?
+
+Què al compartir-ho amb tothom que tingui l'enllaç, si algú agafa per algún casual l'enllaç pot accedir però si el comparteixes amb persones concretes sol ells podràn veure el full. Jo he posat a tothom que té l'enllaç ja que així puc posar l'enllaç al github.
