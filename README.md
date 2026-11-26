@@ -52,3 +52,11 @@
 | **Ds 6 Març**<br>*Costa i Cascais* | Tren des de Cais do Sodré vorejant el mar cap a Cascais. | Passeig pel nucli històric, Boca do Inferno i bus al Cap da Roca. | Tornada a Lisboa i sopar de marisc o bacallà a Baixa. |
 | **Dg 7 Març**<br>*Lisboa Moderna* | Metro a Parque das Nações: Oceanário de Lisboa i telefèric. | Tarda lliure per a compres a l'Avinguda da Liberdade o pujar al Tramvia 28. | Últim sopar especial al barri de Santos o Estrela. |
 | **Dl 8 Març**<br>*Comiat* | Esmorzar tranquil i últimes compres de records (conserves, rajoles). | Trasllat en metro a l'aeroport amb 2,5 hores d'antelació. | Vol de tornada a casa. |
+
+# Enllaç calendari
+
+https://calendar.google.com/calendar/u/0?cid=YXJ1bEBlbHB1aWcueGVpbGwubmV0
+
+# Enllaç full de càlcul
+
+https://docs.google.com/spreadsheets/d/1Nq9QvF-g1kgUHsRhP6bqtJOfugIIEdL-q0jbXyYX7UU/edit?usp=sharing
