@@ -55,7 +55,7 @@
 
 # Calendari
 
-![Calendari](src="https://calendar.google.com/calendar/embed?src=arul%40elpuig.xeill.net&ctz=Europe%2FMadrid") 
+https://calendar.google.com/calendar/u/0?cid=YXJ1bEBlbHB1aWcueGVpbGwubmV0
 
 # Enllaç full de càlcul
 
