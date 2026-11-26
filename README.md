@@ -44,11 +44,11 @@
 
 | Dia | Matí | Tarda | Nit |
 | :--- | :--- | :--- | :--- |
-| **Dl 1 Març**<br>*Arribada i Baixa* | Arribada a l'aeroport, metro (Línia Vermella) a l'hotel i *check-in*. | Passeig per la **Plaça del Comerç**, **Rua Augusta** i pujada a l'**Elevador de Santa Justa**. | Sopar a la zona de **Rossio** i passeig nocturn il·luminat. |
-| **Dt 2 Març**<br>*Alfama i Castell* | Pujada al **Castell de Sant Jordi** a primera hora per evitar cues. | Passejar pels carrerons d'**Alfama**, **Mirador de Santa Llúcia** i **Portas do Sol**. | Sopar amb **Fado** tradicional en una casa petita d'Alfama. |
-| **Dc 3 Març**<br>*Chiado i Bairro Alto* | Cafè a **A Brasileira**, llibreries de **Chiado** i **Convento do Carmo**. | Mirador de **São Pedro de Alcântara** i passeig per **Príncipe Real**. | Tapes i ambient nocturn per **Bairro Alto** i **Cais do Sodré**. |
-| **Dj 4 Març**<br>*Barri de Belém* | Tramvia 15E cap a **Belém**: visita al **Monestir dels Jerònims**. | **Torre de Belém**, **Monument als Descobriments** i **Pastéis de Belém**. | Parada a **LX Factory** (Alcântara) per sopar als seus restaurants. |
-| **Dv 5 Març**<br>*Excursió a Sintra* | Tren des de Rossio (40 min). Pujada al **Palau da Pena**. | Visita als jardins i pous iniciàtics de la **Quinta da Regaleira**. | Tornada en tren a Lisboa i sopar relaxat al **Time Out Market**. |
-| **Ds 6 Març**<br>*Costa i Cascais* | Tren des de Cais do Sodré vorejant el mar cap a **Cascais**. | Passeig pel nucli històric, **Boca do Inferno** i bus al **Cap da Roca**. | Tornada a Lisboa i sopar de marisc o bacallà a **Baixa**. |
-| **Dg 7 Març**<br>*Lisboa Moderna* | Metro a **Parque das Nações**: **Oceanário de Lisboa** i telefèric. | Tarda lliure per a compres a l'**Avinguda da Liberdade** o pujar al **Tramvia 28**. | Últim sopar especial al barri de **Santos** o **Estrela**. |
+| **Dl 1 Març**<br>*Arribada i Baixa* | Arribada a l'aeroport, metro (Línia Vermella) a l'hotel i check-in. | Passeig per la Plaça del Comerç, Rua Augusta i pujada a l'Elevador de Santa Justa. | Sopar a la zona de Rossio i passeig nocturn il·luminat. |
+| **Dt 2 Març**<br>*Alfama i Castell* | Pujada al Castell de Sant Jordi a primera hora per evitar cues. | Passejar pels carrerons d'Alfama, Mirador de Santa Llúcia i Portas do Sol. | Sopar amb Fado tradicional en una casa petita d'Alfama. |
+| **Dc 3 Març**<br>*Chiado i Bairro Alto* | Cafè a A Brasileira, llibreries de Chiado i Convento do Carmo. | Mirador de São Pedro de Alcântara i passeig per Príncipe Real. | Tapes i ambient nocturn per Bairro Alto i Cais do Sodré. |
+| **Dj 4 Març**<br>*Barri de Belém* | Tramvia 15E cap a Belém: visita al Monestir dels Jerònims. | Torre de Belém, Monument als Descobriments i Pastéis de Belém. | Parada a LX Factory (Alcântara) per sopar als seus restaurants. |
+| **Dv 5 Març**<br>*Excursió a Sintra* | Tren des de Rossio (40 min). Pujada al Palau da Pena. | Visita als jardins i pous iniciàtics de la Quinta da Regaleira. | Tornada en tren a Lisboa i sopar relaxat al Time Out Market. |
+| **Ds 6 Març**<br>*Costa i Cascais* | Tren des de Cais do Sodré vorejant el mar cap a Cascais. | Passeig pel nucli històric, Boca do Inferno i bus al Cap da Roca. | Tornada a Lisboa i sopar de marisc o bacallà a Baixa. |
+| **Dg 7 Març**<br>*Lisboa Moderna* | Metro a Parque das Nações: Oceanário de Lisboa i telefèric. | Tarda lliure per a compres a l'Avinguda da Liberdade o pujar al Tramvia 28. | Últim sopar especial al barri de Santos o Estrela. |
 | **Dl 8 Març**<br>*Comiat* | Esmorzar tranquil i últimes compres de records (conserves, rajoles). | Trasllat en metro a l'aeroport amb 2,5 hores d'antelació. | Vol de tornada a casa. |
